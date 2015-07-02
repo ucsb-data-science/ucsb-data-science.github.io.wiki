@@ -4,9 +4,7 @@ Welcome to the ucsb-data-science.github.io wiki!
 - [timing | Doodle](http://doodle.com/8thwhew3t34sehhr#table)
 - BB: walk through [Git and GitHub with RStudio](http://r-pkgs.had.co.nz/git.html)
 - SB: journal article recommender app
-- unconference pitch and organize. Can start with sticky analog style, and later migrate to submitting [github issues](https://github.com/ucsb-data-science/ucsb-data-science.github.io/issues) a la NCEAS CodeFest [sessions](http://nceas.github.io/open-science-codefest/sessions.html)/[issues](https://github.com/nceas/open-science-codefest/issues)
-
-### 
+- unconference pitch and organize further meeting ideas (projects, tutorials...). Can start with sticky analog style, and later migrate to submitting [github issues](https://github.com/ucsb-data-science/ucsb-data-science.github.io/issues) a la NCEAS CodeFest [sessions](http://nceas.github.io/open-science-codefest/sessions.html)/[issues](https://github.com/nceas/open-science-codefest/issues)
 
 ## Meeting Ideas
 - [Kaggle R Tutorial on Machine Learning | DataCamp](https://www.datacamp.com/courses/kaggle-r-tutorial-on-machine-learning): 1 hour, online embedded R. Others: [Getting Started with R - Titanic: Machine Learning from Disaster | Kaggle](https://www.kaggle.com/c/titanic/details/new-getting-started-with-r)
@@ -15,10 +13,11 @@ Welcome to the ucsb-data-science.github.io wiki!
 - analyzing your journal articles
 - interactive campus map
 - analyzing open Santa Barbara or UCSB data
-  - [FoodBank SB County](http://www.foodbanksbc.org/). See [map & stats site example for FeedingTexas.org](http://www.feedingtexas.org/zip/78850/) and code in github [thinkshout/feeding-texas](https://github.com/thinkshout/feeding-texas) and [ThinkShout philosophy on nonprofits & open-source)
+  - [FoodBank SB County](http://www.foodbanksbc.org/). See [map & stats site example for FeedingTexas.org](http://www.feedingtexas.org/zip/78850/) and code in github [thinkshout/feeding-texas](https://github.com/thinkshout/feeding-texas) and [ThinkShout philosophy on nonprofits & open-source](http://thinkshout.com/blog/2015/03/the-how-and-why-of-open-source/)
 
 
 ## Resources
+Here's a semi random collection of resources.
 - **R**
   - [CRAN Task View: Machine Learning & Statistical Learning](http://cran.r-project.org/web/views/MachineLearning.html)
 - **Python**
