@@ -1,5 +1,3 @@
-# 2015-06-30 Meeting notes
-
 1. Introductions
 1. Purpose
   1. Learning
