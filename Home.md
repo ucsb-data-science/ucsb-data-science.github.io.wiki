@@ -2,8 +2,8 @@ Welcome to the ucsb-data-science.github.io wiki!
 
 ## 2nd Meeting
 - [timing | Doodle](http://doodle.com/8thwhew3t34sehhr#table)
-- BB: walk through [Git and GitHub with RStudio](http://r-pkgs.had.co.nz/git.html)
-- SB: journal article recommender app
+- Ben: walk through [Git and GitHub with RStudio](http://r-pkgs.had.co.nz/git.html)
+- Steven: journal article recommender app
 - unconference pitch and organize further meeting ideas (projects, tutorials...). Can start with sticky analog style, and later migrate to submitting [github issues](https://github.com/ucsb-data-science/ucsb-data-science.github.io/issues) a la NCEAS CodeFest [sessions](http://nceas.github.io/open-science-codefest/sessions.html)/[issues](https://github.com/nceas/open-science-codefest/issues)
 
 ## Meeting Ideas
