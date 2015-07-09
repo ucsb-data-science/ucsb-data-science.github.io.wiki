@@ -8,6 +8,7 @@ Welcome to the ucsb-data-science.github.io wiki!
 
 ## Meeting Ideas
 - [Kaggle R Tutorial on Machine Learning | DataCamp](https://www.datacamp.com/courses/kaggle-r-tutorial-on-machine-learning): 1 hour, online embedded R. Others: [Getting Started with R - Titanic: Machine Learning from Disaster | Kaggle](https://www.kaggle.com/c/titanic/details/new-getting-started-with-r)
+- neural networks & trippy images: Google Research blog [#1 explanation](http://googleresearch.blogspot.ca/2015/06/inceptionism-going-deeper-into-neural.html?m=1), [#2 example](http://googleresearch.blogspot.ca/2015/07/deepdream-code-example-for-visualizing.html?m=1) as iPython notebook in Github repo [google/deepdream](https://github.com/google/deepdream)
 - Kaggle competitions
 - data visualization (word clouds anyone?) 
 - analyzing your journal articles
