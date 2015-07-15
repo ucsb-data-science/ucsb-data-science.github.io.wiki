@@ -16,7 +16,7 @@ Please feel free to email Ben Best (bdbest@gmail.com) with your Github user acco
 - analyzing your journal articles
 - interactive campus map
 - analyzing open Santa Barbara or UCSB data
-  - [FoodBank SB County](http://www.foodbanksbc.org/). See [map & stats site example for FeedingTexas.org](http://www.feedingtexas.org/zip/78850/) and code in github [thinkshout/feeding-texas](https://github.com/thinkshout/feeding-texas) and [ThinkShout philosophy on nonprofits & open-source](http://thinkshout.com/blog/2015/03/the-how-and-why-of-open-source/)
+  - [FoodBank SB County](http://www.foodbanksbc.org/). Melissa Fontaine presented on behalf of FoodBankSBC at [SB Data Science Summer Ignite Talks (2015-06-23)](http://www.meetup.com/Santa-Barbara-Data-Science/events/222797072/) and expressed interest in going from xls to cooler visualizations. Jogged memory of a cool [map & stats example for FeedingTexas.org](http://www.feedingtexas.org/zip/78850/) with code freely available in github [thinkshout/feeding-texas](https://github.com/thinkshout/feeding-texas) based on the [ThinkShout philosophy on nonprofits & open-source](http://thinkshout.com/blog/2015/03/the-how-and-why-of-open-source/).
 
 
 ## Resources
