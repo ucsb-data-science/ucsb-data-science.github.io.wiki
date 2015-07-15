@@ -1,5 +1,7 @@
 Welcome to the ucsb-data-science.github.io wiki!
 
+Please feel free to email Ben Best (bdbest@gmail.com) with your Github user account name if you have any interest in contributing to the content on this site (which we highly encourage ;).
+
 ## 2nd Meeting
 - [timing | Doodle](http://doodle.com/8thwhew3t34sehhr#table)
 - Ben: walk through [Git and GitHub with RStudio](http://r-pkgs.had.co.nz/git.html)
