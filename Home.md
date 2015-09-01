@@ -10,6 +10,9 @@ Please feel free to email Ben Best (bdbest@gmail.com) with your Github user acco
 
 ## Meeting Ideas
 - [Kaggle R Tutorial on Machine Learning | DataCamp](https://www.datacamp.com/courses/kaggle-r-tutorial-on-machine-learning): 1 hour, online embedded R. Others: [Getting Started with R - Titanic: Machine Learning from Disaster | Kaggle](https://www.kaggle.com/c/titanic/details/new-getting-started-with-r)
+  - [Titanic with Julia - Of Data Monsters](http://ajkl.github.io/2015/08/10/Titanic-with-Julia/)
+  - [Identify endangered right whales in aerial photographs | Kaggle](https://www.kaggle.com/c/noaa-right-whale-recognition)
+  - [Ocean Ship Logbooks (1750-1850) | Kaggle](https://www.kaggle.com/c/climate-data-from-ocean-ships)
 - neural networks & trippy images: Google Research blog [#1 explanation](http://googleresearch.blogspot.ca/2015/06/inceptionism-going-deeper-into-neural.html?m=1), [#2 example](http://googleresearch.blogspot.ca/2015/07/deepdream-code-example-for-visualizing.html?m=1) as iPython notebook in Github repo [google/deepdream](https://github.com/google/deepdream)
 - Kaggle competitions
 - data visualization (word clouds anyone?) 
