@@ -46,3 +46,9 @@ pal  = colorRampPalette(cols) # interpolate the 4 colors to return a function
 
 ```
 
+- Stanford paper on qualitative
+- [iWantHue](http://tools.medialab.sciences-po.fr/iwanthue/)
+- [Practical Rules for Using Colors](www.perceptualedge.com/articles/visual.../rules_for_using_color.pdf
+)
+
+- BB: can also write to PDF, and edit in Illustrator
