@@ -5,8 +5,7 @@ Please feel free to email Ben Best (bdbest@gmail.com) with your Github user acco
 ## Community Resources
 * [Santa Barbara Data Science (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-Data-Science/)
 * [Santa Barbara R Users Group (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-R-Users-Group/)
-Learning-Meetup/)
-* [Santa Barbara Machine Learning Meetup (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-Machine-
+* [Santa Barbara Machine Learning Meetup (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-Machine-Learning-Meetup/)
 * [Machine Learning and Data Mining | UCSB Computer Science](https://www.cs.ucsb.edu/research/machine-learning-and-data-mining)
 
 ## 2nd Meeting
