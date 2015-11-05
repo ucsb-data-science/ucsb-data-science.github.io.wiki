@@ -2,6 +2,13 @@ Welcome to the ucsb-data-science.github.io wiki!
 
 Please feel free to email Ben Best (bdbest@gmail.com) with your Github user account name if you have any interest in contributing to the content on this site (which we highly encourage ;).
 
+## Community Resources
+* [Santa Barbara Data Science (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-Data-Science/)
+* [Santa Barbara R Users Group (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-R-Users-Group/)
+Learning-Meetup/)
+* [Santa Barbara Machine Learning Meetup (Santa Barbara, CA) - Meetup](http://www.meetup.com/Santa-Barbara-Machine-
+* [Machine Learning and Data Mining | UCSB Computer Science](https://www.cs.ucsb.edu/research/machine-learning-and-data-mining)
+
 ## 2nd Meeting
 - [timing | Doodle](http://doodle.com/8thwhew3t34sehhr#table)
 - Ben: walk through [Git and GitHub with RStudio](http://r-pkgs.had.co.nz/git.html)
